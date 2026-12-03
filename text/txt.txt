@@ -1,0 +1,20 @@
+js : JavaScript is a programming language used to make 
+websites interactive and dynamic by handling events, validating forms, 
+and updating content,a versatile scripting language that makes websites interactive and responsive communication with servers to improve the overall user experience.
+
+React: React is a JavaScript library used to build interactive,
+ reusable, and component-based user interfaces for modern web 
+ applications.
+
+
+props :Props are an important feature of React that allow data to be passed from one component to another, 
+mainly from a parent component to a child component. They are used to make components dynamic, reusable 
+and flexible by allowing different values, such as names, numbers, images and functions, to be shared 
+between components. Props are read-only, which means a child component cannot directly change the values 
+received from its parent. They help maintain a clear data flow and make React applications easier to 
+manage, organize and develop
+
+
+onclick:onClick is an event handler in JavaScript and React that is used to perform a specific action 
+when a user clicks on an element, such as a button, image or link. It calls a function in response to 
+the click event and helps make web pages interactive and responsive.
