@@ -1,0 +1,29 @@
+1.Student Records Management System – React & Supabase
+
+Developed a student record management application using React and Supabase to manage student information efficiently. 
+Implemented CRUD (Create, Read, Update, Delete) operations to add new student records, display existing data, update 
+student details, and delete records. Integrated Supabase as the backend database for real-time data storage and retrieval. 
+This project helped me understand database integration and backend services.
+
+
+2.Movie Application – React & TMDB API
+Built a dynamic movie application using React and The Movie Database (TMDB) API. Generated and integrated an API key to fetch real-time movie
+information from an external API. Implemented features to display popular movies, movie posters, titles, and other movie details. Used Axios for
+API requests and React components to create a structured and interactive user interface. This project improved my understanding of API
+integration and asynchronous data fetching.
+
+3.User Authentication Application – React & Supabase Authentication
+
+Created a user authentication application using React and Supabase Authentication. Implemented user registration (Sign Up), login (Sign In), and
+logout functionality. Integrated Supabase to securely manage user authentication and sessions. Also worked on form validation, handling
+authentication errors, and managing user access to protected pages. This project helped me understand authentication workflows and
+frontend-backend integration.
+
+/////////////////////////////////////////////
+routing  :   navigates between different pages without reloading the website.
+global state management   :  shares and manages data across multiple components.
+Notifications  : 	displays messages like success, error, warning or information to users.
+Pagination :	divides large amounts of data into smaller pages for easier viewing.
+API	Allows  :  an application to communicate with external services and fetch data.
+Supabase  :	provides backend services like database storage and authentication.
+Authentication System	:  Verifies user identity through login and signup.
