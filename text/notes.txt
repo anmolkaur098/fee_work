@@ -1,0 +1,91 @@
+NOTES APP 
+=>
+main.jsx – Main entry point
+This file is the starting point of the React application. 
+It connects all the pages using React Router and defines routes for Home, 
+SignIn, SignUp and Students. It also initializes the authentication session 
+and uses Suspense for loading components when required.
+
+=>
+App.jsx – Main application layout
+This file manages the main layout after the user logs in. It displays the logo, 
+logged-in user's name and Logout button. It also includes the Notes component and handles 
+logout by clearing student records and redirecting the user to the Home page.
+
+=>
+
+Home.jsx – Home page
+This file displays the starting page of the Notes App. 
+It contains the logo, background image and two buttons: SignUp and SignIn. 
+It uses the useNavigate() function to take users to the registration or login page when they click the respective button.
+
+
+=>
+Notes.jsx – Notes management page
+This file contains the main interface of the Notes App. 
+It allows users to add new notes, view saved notes, edit existing notes and 
+delete unwanted notes. It uses useState() to manage form values and connects with useNotesStore.js for database operations.
+ 
+ 
+=>
+
+ useNotesStore.js – Notes data management
+= This file manages all the operations related to notes using Zustand and Supabase. 
+It contains functions like fetchNotes(), addNote(), updateNote(), deleteNote() and clearNotes(). 
+These functions help retrieve, insert, update and delete notes from the database.
+
+
+ useAuthStore.jsx – Authentication management
+= This file handles the authentication process of the application using Zustand and Supabase. 
+It contains functions like signUp(), signIn(), signOut() and setAuthUser(). 
+These functions allow users to create accounts, log in, log out and maintain their authentication details.
+
+ supabaseClient.js – Supabase connection
+= This file establishes the connection between the React application and Supabase. 
+It uses createClient() to connect through the project URL and anon key stored in environment variables. 
+The exported supabase client is used by other files for authentication and database operations.
+
+
+
+
+
+ SignUp.jsx – User registration page
+= This file provides the registration form for new users. It collects the user's name, email, password and confirm password. 
+It validates the entered details and uses the signUp() function from useAuthStore.jsx to create a new account.
+ 
+ 
+ SignIn.jsx – User login page
+This file provides the login form for registered users. 
+It collects the email and password and checks whether the entered details are valid. 
+It calls the signIn() function from useAuthStore.jsx to authenticate the user and redirects them after successful login.
+
+
+=>session.jsx – Authentication session management
+= This file checks and maintains the user's login session when the application starts. 
+It uses getSession() to check the existing session and onAuthStateChange() to listen for authentication changes. 
+It updates the Zustand authentication store whenever the user's session changes.
+
+
+
+=>Protected.jsx – Protected route management
+= This file restricts access to pages that require authentication. 
+It checks whether the user is logged in before allowing access. It uses Outlet to display 
+protected pages and Navigate to redirect users to the SignIn page if they are not authenticated.
+
+
+=>Student.jsx – Student result page
+= This file displays the Student Exam Result page along with the logged-in user's name and Logout 
+button. It uses the authentication store to get user details and the student store to clear locally 
+stored records during logout. Currently, it displays the heading rather than actual student results.
+
+
+=>useStudentStore.js – Student data management
+= This file manages student records using Zustand and Supabase. It contains functions 
+like getRecords(), addRecord(), updateRecord(), deleteRecord() and clearRecords(). 
+These functions perform database operations such as fetching, adding, updating and deleting student records.
+
+
+=>index.css – Styling file
+= This file controls the overall appearance of the Notes App. 
+It contains CSS classes for layouts, backgrounds, buttons, forms, spacing, colours and text. 
+Classes like fxc, jsb, p2, bg70 and w100 are used throughout components to maintain a consistent design.
